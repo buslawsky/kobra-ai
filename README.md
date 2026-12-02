@@ -98,7 +98,7 @@ CPU execution may be possible, but training performance will be significantly lo
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/KOBRA_AI.git
+git clone https://github.com/buslawsky/KOBRA_AI.git
 cd KOBRA_AI
 ```
 
