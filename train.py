@@ -12,7 +12,7 @@ import torch
 from torch.utils.data import Dataset, DataLoader
 from tqdm import trange
 
-from kobra.model import KobraAI, count_parameters
+from kobra.model import KobraGPT, count_parameters
 from kobra.tokenizer import KobraBPETokenizer
 
 
@@ -122,7 +122,7 @@ def main():
         drop_last=False
     )
 
-    model = KobraAI(
+    model = KobraGPT(
         vocab_size=cfg["vocab_size"],
         context_length=cfg["context_length"],
         d_model=cfg["d_model"],

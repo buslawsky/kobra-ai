@@ -6,7 +6,7 @@ from kobra.tokenizer import KobraBPETokenizer, BOS, EOS
 
 def main():
     p = argparse.ArgumentParser(description="Czat z lokalnym modelem KOBRA AI")
-    p.add_argument("--checkpoint", default="checkpoints/kobra_final.pt")
+    p.add_argument("--checkpoint", default="checkpoints/kobra_best.pt")
     p.add_argument("--tokenizer", default="tokenizer.json")
     p.add_argument("--max-new-tokens", type=int, default=180)
     args = p.parse_args()
