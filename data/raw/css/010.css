@@ -1,0 +1,1 @@
+.dialog-backdrop{position:fixed;inset:0;display:grid;place-items:center;background:rgb(10 20 30 / 55%)}.dialog{width:min(32rem,calc(100% - 2rem));padding:1.5rem;border-radius:.8rem;background:white;box-shadow:0 1rem 3rem #0005}

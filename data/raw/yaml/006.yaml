@@ -1,0 +1,5 @@
+backup:
+  source: ./var/app.db
+  destination: ./backups
+  keep_last: 7
+  verify_after_copy: true

@@ -1,0 +1,9 @@
+application:
+  name: FieldNotes
+  environment: development
+logging:
+  level: info
+  redact_fields: [email, phone]
+features:
+  offline_drafts: true
+  beta_search: false

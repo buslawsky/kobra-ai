@@ -1,0 +1,1 @@
+{"service":"thumbnail-worker","retry":{"maxAttempts":4,"initialDelayMs":250},"limits":{"concurrency":3,"maxImageBytes":8000000}}

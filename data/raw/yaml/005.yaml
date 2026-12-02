@@ -1,0 +1,7 @@
+catalog:
+  currency: EUR
+  page_size: 24
+  categories: [books, stationery, home]
+  filters:
+    allow_sorting: true
+    max_selected: 5

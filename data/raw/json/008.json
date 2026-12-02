@@ -1,0 +1,1 @@
+{"dashboard":{"title":"Service health","refreshSeconds":60,"panels":[{"metric":"requests_per_minute","kind":"line"},{"metric":"error_rate","kind":"gauge","warningAbove":0.02}]}}

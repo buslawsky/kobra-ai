@@ -1,0 +1,1 @@
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem}.product-card{border:1px solid #d5dce3;border-radius:.75rem;background:white;overflow:hidden}.product-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
