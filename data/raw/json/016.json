@@ -1,0 +1,25 @@
+{
+  "sourceExample": {
+    "name": "weekly-summary",
+    "schedule": {
+      "day": "MONDAY",
+      "time": "08:30",
+      "timeZone": "Europe/Warsaw"
+    },
+    "recipients": [
+      "team@example.test"
+    ],
+    "enabled": true
+  },
+  "extendedExercise": {
+    "topic": "aggregation",
+    "enabled": true,
+    "page": 6,
+    "items": [
+      {
+        "id": "sample-6",
+        "status": "ready"
+      }
+    ]
+  }
+}

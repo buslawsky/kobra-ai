@@ -1,0 +1,15 @@
+source_example: |
+    server:
+      host: 127.0.0.1
+      port: 8080
+      read_timeout_seconds: 10
+    healthcheck:
+      path: /health
+      interval_seconds: 30
+extended_exercise:
+  topic: reporting
+  enabled: true
+  page: 2
+  items:
+    - id: sample-2
+      status: ready

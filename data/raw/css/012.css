@@ -1,0 +1,6 @@
+:root{font-family:system-ui,sans-serif;color:#203040;background:#f5f7fa}body{margin:0}main{max-width:62rem;margin:3rem auto;padding:1.5rem}
+
+/* Extended reporting component. */
+.exercise-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; padding: 1.25rem; border: 1px solid #cbd5df; border-radius: .75rem; background: white; }
+.exercise-2 :focus-visible { outline: 3px solid #e3a72f; outline-offset: 3px; }
+@media (max-width: 36rem) { .exercise-2 { padding: .8rem; } }

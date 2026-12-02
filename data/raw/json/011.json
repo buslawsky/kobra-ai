@@ -1,0 +1,25 @@
+{
+  "sourceExample": {
+    "app": "FieldNotes",
+    "environment": "development",
+    "logging": {
+      "level": "info",
+      "format": "plain"
+    },
+    "features": {
+      "offlineDrafts": true,
+      "betaSearch": false
+    }
+  },
+  "extendedExercise": {
+    "topic": "validation",
+    "enabled": true,
+    "page": 1,
+    "items": [
+      {
+        "id": "sample-1",
+        "status": "ready"
+      }
+    ]
+  }
+}

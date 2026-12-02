@@ -1,0 +1,14 @@
+source_example: |
+    jobs:
+      weekly_digest:
+        enabled: true
+        weekday: monday
+        local_time: "08:30"
+        recipients_file: ./config/recipients.txt
+extended_exercise:
+  topic: file handling
+  enabled: true
+  page: 4
+  items:
+    - id: sample-4
+      status: ready

@@ -1,0 +1,15 @@
+source_example: |
+    catalog:
+      currency: EUR
+      page_size: 24
+      categories: [books, stationery, home]
+      filters:
+        allow_sorting: true
+        max_selected: 5
+extended_exercise:
+  topic: sorting
+  enabled: true
+  page: 5
+  items:
+    - id: sample-5
+      status: ready

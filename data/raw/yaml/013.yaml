@@ -1,0 +1,16 @@
+source_example: |
+    database:
+      driver: sqlite
+      path: ./var/app.db
+      pool:
+        max_open: 5
+        max_idle: 2
+    migrations:
+      run_on_start: false
+extended_exercise:
+  topic: pagination
+  enabled: true
+  page: 3
+  items:
+    - id: sample-3
+      status: ready

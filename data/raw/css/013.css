@@ -1,0 +1,6 @@
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 5vw;background:#18324b;color:white}.site-header a{color:inherit}.site-nav{display:flex;gap:1rem}
+
+/* Extended pagination component. */
+.exercise-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; padding: 1.25rem; border: 1px solid #cbd5df; border-radius: .75rem; background: white; }
+.exercise-3 :focus-visible { outline: 3px solid #e3a72f; outline-offset: 3px; }
+@media (max-width: 36rem) { .exercise-3 { padding: .8rem; } }
