@@ -1,7 +1,0 @@
-server:
-  host: 127.0.0.1
-  port: 8080
-  read_timeout_seconds: 10
-healthcheck:
-  path: /health
-  interval_seconds: 30

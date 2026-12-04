@@ -1,8 +1,0 @@
-monitoring:
-  sample_interval_seconds: 60
-  alerts:
-    error_rate:
-      warning_above: 0.02
-      critical_above: 0.08
-    disk_free_percent:
-      critical_below: 10

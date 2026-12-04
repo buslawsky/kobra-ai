@@ -1,8 +1,0 @@
-worker:
-  queue: image-thumbnails
-  concurrency: 3
-  retry:
-    attempts: 4
-    delay_ms: 250
-  limits:
-    max_file_bytes: 8000000

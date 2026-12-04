@@ -1,6 +1,0 @@
-jobs:
-  weekly_digest:
-    enabled: true
-    weekday: monday
-    local_time: "08:30"
-    recipients_file: ./config/recipients.txt

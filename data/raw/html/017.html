@@ -1,6 +1,0 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Task Board</title><link rel="stylesheet" href="017.css"><script src="017.js" defer></script></head>
-<body><header><a href="/">Neighborhood tasks</a><nav aria-label="Main"><a href="#board">Board</a><a href="#about">About</a></nav></header>
-<main><section><p>Plan something good</p><h1>Small tasks, shared progress</h1><p>Add a task, choose a priority, and keep the group moving.</p></section>
-<section><h2>Add a task</h2><form id="task-form"><label for="title">Task title</label><input id="title" name="title" maxlength="80" required><label for="priority">Priority</label><select id="priority" name="priority"><option value="1">Low</option><option value="2">Normal</option><option value="3">High</option></select><button>Add task</button></form><p id="feedback" role="status" aria-live="polite"></p></section>
-<section id="board"><h2>Tasks</h2><label for="filter">Filter</label><input id="filter" type="search"><ul id="task-list"></ul><p id="empty">No matching tasks.</p></section><section id="about"><h2>About</h2><p>Tasks are saved in this browser.</p></section></main><footer><small>Local demo; no account required.</small></footer></body></html>

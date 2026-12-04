@@ -1,7 +1,0 @@
-local_api:
-  base_url: http://127.0.0.1:8081
-  timeout_seconds: 5
-  headers:
-    X-Demo-Mode: "true"
-  credentials:
-    api_key: YOUR_API_KEY

@@ -1,8 +1,0 @@
-ui:
-  theme: system
-  locale: en-GB
-  navigation:
-    - label: Overview
-      path: /
-    - label: Reports
-      path: /reports

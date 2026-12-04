@@ -1,1 +1,0 @@
-.bar-chart{display:flex;align-items:end;gap:.75rem;min-height:12rem;padding:1rem}.bar-chart__bar{flex:1;height:var(--value);background:#5278b8;border-radius:.3rem .3rem 0 0}.bar-chart__bar:nth-child(even){background:#34a28b}

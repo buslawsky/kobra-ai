@@ -1,1 +1,0 @@
-class RecentSearches{constructor(limit=5){this.limit=Math.max(1,limit);this.items=[]}add(term){const x=term.trim();if(x)this.items=[x,...this.items.filter(v=>v!==x)].slice(0,this.limit)}list(){return [...this.items]}}

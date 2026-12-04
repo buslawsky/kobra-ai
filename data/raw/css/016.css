@@ -1,6 +1,0 @@
-.field{display:grid;gap:.35rem;margin-block:1rem}.field input,.field textarea{box-sizing:border-box;width:100%;border:1px solid #788796;border-radius:.35rem;padding:.65rem;font:inherit}.field input:focus{outline:2px solid #3578bd}
-
-/* Extended aggregation component. */
-.exercise-6 { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; padding: 1.25rem; border: 1px solid #cbd5df; border-radius: .75rem; background: white; }
-.exercise-6 :focus-visible { outline: 3px solid #e3a72f; outline-offset: 3px; }
-@media (max-width: 36rem) { .exercise-6 { padding: .8rem; } }
