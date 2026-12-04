@@ -1,19 +1,19 @@
 
 {
-  "vocab_size": 8192,
+  "vocab_size": 2307,
   "context_length": 512,
-  "d_model": 384,
-  "n_layers": 6,
-  "n_heads": 6,
-  "d_ff": 1536,
+  "d_model": 512,
+  "n_layers": 8,
+  "n_heads": 8,
+  "d_ff": 2048,
   "dropout": 0.1,
   "batch_size": 2,
   "grad_accum_steps": 8,
   "learning_rate": 0.0001,
   "weight_decay": 0.1,
-  "max_steps": 10000,
-  "eval_interval": 250,
+  "max_steps": 2000,
+  "eval_interval": 100,
   "save_interval": 500,
-  "warmup_steps": 200,
+  "warmup_steps": 100,
   "seed": 42
 }
