@@ -150,8 +150,6 @@ def main():
 
     start_step = 0
     best_val_loss = float("inf")
-    patience = 5
-    patience_counter = 0
 
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -170,10 +168,6 @@ def main():
         best_val_loss = checkpoint.get(
             "best_val_loss", float("inf")
         )
-        patience_counter = checkpoint.get(
-            "patience_counter", 0
-        )
-
         print("Wznowiono od kroku:", start_step)
         print("Najlepszy val_loss:", best_val_loss)
 
@@ -261,7 +255,6 @@ def main():
             if val_loss < best_val_loss:
 
                 best_val_loss = val_loss
-                patience_counter = 0
 
                 torch.save({
                     "step": step + 1,
@@ -269,8 +262,7 @@ def main():
                     "optimizer": optimizer.state_dict(),
                     "config": cfg,
                     "active_vocab_size": tok.active_vocab_size,
-                    "best_val_loss": best_val_loss,
-                    "patience_counter": patience_counter
+                    "best_val_loss": best_val_loss
                 }, out / "kobra_best.pt")
 
                 print(
@@ -279,18 +271,7 @@ def main():
                 )
 
             else:
-                patience_counter += 1
-
-                print(
-                    f"Brak poprawy: "
-                    f"{patience_counter}/{patience}"
-                )
-
-            # Early stopping
-            if patience_counter >= patience:
-                print("\nEARLY STOPPING!")
-                print("Najlepszy val_loss:", best_val_loss)
-                break
+                print("Brak poprawy val_loss; trening trwa dalej.")
 
         # Zwykłe checkpointy
         if (step + 1) % cfg["save_interval"] == 0:
@@ -302,8 +283,7 @@ def main():
                 "optimizer": optimizer.state_dict(),
                 "config": cfg,
                 "active_vocab_size": tok.active_vocab_size,
-                "best_val_loss": best_val_loss,
-                "patience_counter": patience_counter
+                "best_val_loss": best_val_loss
             }, path)
 
             print("\nCheckpoint:", path)
